@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gustavomadeira.com.br/sitemap.xml
